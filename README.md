@@ -1,6 +1,6 @@
 # Ring Notify: calls and messages on a cheap R11 smart ring
 
-I was looking all over the web for a ring that shows me who is calling or messaging, and found nothing. Meanwhile I had a cheap R11 ring with a small screen sitting in a drawer doing nothing, with a heart rate monitor and steps that were almost useless to me. So I repurposed it.
+I was looking all over the web for a ring that shows me who is calling or messaging, and found nothing. Meanwhile I had a cheap R11 ring with a small screen sitting in a drawer. It does heart rate and steps, but I already wear a RingConn for those, so I never really used it. So I repurposed it.
 
 Now it shows who it is for calls, SMS and WhatsApp. With an iPhone it needs no app. With Android it uses a small one.
 
